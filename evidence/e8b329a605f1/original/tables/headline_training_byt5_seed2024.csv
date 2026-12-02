@@ -1,0 +1,2 @@
+condition,seed,epoch,n_train,n_val,training_loss,val_loss,full_epoch_completed,duration_minutes,headline_test_sha
+byt5,2024,2.0,2000,250,8.078498149871827,0.7424281239509583,True,36.78480011918334,64b1c819b0d8d4631c10d1a9bf5bb774b3d9b487c44722946885f5e3fe8f6ea7

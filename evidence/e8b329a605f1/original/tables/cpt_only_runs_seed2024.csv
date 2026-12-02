@@ -1,0 +1,2 @@
+seed,branch,completed_steps,completed_epoch,full_epoch_completed,train_docs,val_docs,val_loss,train_loss,duration_minutes,split_sha
+2024,CPT_QLoRA_1p5B,1013,1.0,True,8100,900,1.571203589439392,1.7426803848703427,359.70787058785,3a88e057d322b349bc58634111c0fc33c727e64929238c30aeea621577c59514

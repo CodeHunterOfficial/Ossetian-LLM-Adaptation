@@ -1,0 +1,15 @@
+{
+  "cpt_near_duplicate_cutoff": 0.9,
+  "cpt_split_sha": "3a88e057d322b349bc58634111c0fc33c727e64929238c30aeea621577c59514",
+  "headline_near_dedup_cutoff": 0.89,
+  "headline_near_dedup_method": "char_tfidf_connected_components",
+  "headline_near_dedup_removed": 12,
+  "headline_sample_seed": 2026,
+  "test": 300,
+  "test_ids_sha256": "64b1c819b0d8d4631c10d1a9bf5bb774b3d9b487c44722946885f5e3fe8f6ea7",
+  "title_removed_from_body": true,
+  "train": 2000,
+  "train_ids_sha256": "6085b4255f01109151a87cf4800763fcb9845d8ea10fb79762b9cf808265e498",
+  "val": 250,
+  "val_ids_sha256": "6f8164bf1c8a38ca4b2dee475c6053efeb8bfb2cb3e76edf867c958be7595078"
+}

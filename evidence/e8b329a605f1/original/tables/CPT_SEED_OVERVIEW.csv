@@ -1,0 +1,4 @@
+seed,val_loss,duration_minutes,completed_steps,origin,eval_scope
+42,1.5748175382614136,367.65062672568337,1013,LEGACY_SEED42,120 development docs; NOT final 180
+123,1.5744926929473877,359.83194806738334,1013,cpt_only_runs_seed123.csv,not_assigned
+2024,1.571203589439392,359.70787058785,1013,cpt_only_runs_seed2024.csv,not_assigned

@@ -1,0 +1,9 @@
+n_train,branch,sft_input_tokens_two_epochs,sft_supervised_tokens_two_epochs,cpt_tokens_one_epoch,nominal_total_tokens,note
+250,sft,263774,18536,0,263774,CPT reuse/amortization not included; token counts not FLOPs; historical full recipe may differ
+250,cpt_sft,263774,18536,2706921,2970695,CPT reuse/amortization not included; token counts not FLOPs; historical full recipe may differ
+500,sft,530006,35788,0,530006,CPT reuse/amortization not included; token counts not FLOPs; historical full recipe may differ
+500,cpt_sft,530006,35788,2706921,3236927,CPT reuse/amortization not included; token counts not FLOPs; historical full recipe may differ
+1000,sft,1055100,71086,0,1055100,CPT reuse/amortization not included; token counts not FLOPs; historical full recipe may differ
+1000,cpt_sft,1055100,71086,2706921,3762021,CPT reuse/amortization not included; token counts not FLOPs; historical full recipe may differ
+1989,sft,2103034,144478,0,2103034,CPT reuse/amortization not included; token counts not FLOPs; historical full recipe may differ
+1989,cpt_sft,2103034,144478,2706921,4809955,CPT reuse/amortization not included; token counts not FLOPs; historical full recipe may differ

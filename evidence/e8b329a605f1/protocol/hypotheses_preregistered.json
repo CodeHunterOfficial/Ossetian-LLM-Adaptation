@@ -1,0 +1,37 @@
+{
+  "H1": {
+    "pair": "qwen_base→qwen_cpt",
+    "primary": "document NLL/token difference",
+    "task": "lm"
+  },
+  "H2": {
+    "pair": "qwen_sft→qwen_cpt_sft",
+    "primary": "chrF++ paired difference",
+    "task": "headline"
+  },
+  "H3": {
+    "pair": "mt5→byt5",
+    "primary": "chrF++ paired difference",
+    "task": "headline"
+  },
+  "H4": {
+    "pair": "direct→rag_qdrant",
+    "primary": "chrF++ paired difference + human faithfulness",
+    "task": "pipeline"
+  },
+  "H4b": {
+    "pair": "rag_tfidf→rag_qdrant",
+    "primary": "chrF++ paired difference",
+    "task": "pipeline"
+  },
+  "H5": {
+    "pair": "direct→agents",
+    "primary": "human factual error rate, chrF++ secondary",
+    "task": "pipeline"
+  },
+  "H6": {
+    "pair": "source categories",
+    "primary": "per-source paired effect",
+    "task": "lm+headline"
+  }
+}

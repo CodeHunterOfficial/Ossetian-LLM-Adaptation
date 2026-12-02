@@ -1,0 +1,20 @@
+{
+  "cpt_total_docs": 9000,
+  "max_cpt_tokens_per_doc": 384,
+  "max_input_characters_per_doc": 6000,
+  "tokenizer": "Qwen/Qwen2.5-1.5B-Instruct",
+  "train": {
+    "fraction_at_token_limit": 0.6830864197530864,
+    "model_tokens_total_one_epoch": 2706921,
+    "n_docs": 8100,
+    "tokens_mean_per_doc": 334.1877777777778,
+    "tokens_median_per_doc": 384.0
+  },
+  "val": {
+    "fraction_at_token_limit": 0.6744444444444444,
+    "model_tokens_total_one_epoch": 295924,
+    "n_docs": 900,
+    "tokens_mean_per_doc": 328.80444444444447,
+    "tokens_median_per_doc": 384.0
+  }
+}

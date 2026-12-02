@@ -1,0 +1,23 @@
+{
+  "all_evaluations_verified": true,
+  "all_new_weights_verified": false,
+  "base_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "created_utc": "2026-12-01T08:41:31.616202+00:00",
+  "expected_evaluations": 16,
+  "expected_new_adapters": 12,
+  "known_lost_adapter": "abl_sft_cpt_sft_n1000_seed123",
+  "locked_input_sha": "735f71ff3f80b4a347fd514f224df5e4c8543d5bec0216fd4c3a323ad9e85cec",
+  "resamples": 20000,
+  "rng_seed": 271828,
+  "statistical_scope": "Post hoc, conditional on fixed seeds; resample paired documents, not rows/seeds. Sign-flip assumes exchangeable signs. Fixed epochs confound sample size and steps; mixed hardware confounds across-size comparisons. NI margin not predetermined.",
+  "subset_manifest_sha": "32c6ba447b9cd06672cb59a2d778f0a2b7ceaf53fca0985e66e55d6c9b861221",
+  "test_sha": "64b1c819b0d8d4631c10d1a9bf5bb774b3d9b487c44722946885f5e3fe8f6ea7",
+  "unverified_new_weight_jobs": [
+    "abl_sft_cpt_sft_n1000_seed123",
+    "abl_sft_sft_n1000_seed2024",
+    "abl_sft_cpt_sft_n1000_seed2024"
+  ],
+  "verified_evaluations": 16,
+  "verified_new_adapter_files": 9,
+  "verified_output_policy": "Independently rescored saved predictions with verified score hash, training/evaluation metadata and adapter config; physical weight availability reported separately. No proof of new generation."
+}

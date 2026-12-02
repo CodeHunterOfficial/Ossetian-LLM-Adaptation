@@ -1,0 +1,16 @@
+{
+  "news_candidates": 2500,
+  "selected_ids_sha256": "3a88e057d322b349bc58634111c0fc33c727e64929238c30aeea621577c59514",
+  "selection_seed": 1729,
+  "source_revisions": {
+    "OssetianNLPWorld/ossetian-news-cluster": "61f2df442274bf32fd69e642dea98e5dd01bd251",
+    "OssetianNLPWorld/ossetian-web-corpus": "86f78c9a15b782f2c4195a90a768ba93857a7435"
+  },
+  "test_docs": 300,
+  "test_ids_sha256": "737925d0863c75e0fcaf5ab5a302771801555f53bf5cf2b257814ef16d886e4f",
+  "train_docs": 8100,
+  "train_ids_sha256": "549439cc37e79351402cd6cbec0f8ca4b02d45b86272fab89a194ad99816034a",
+  "val_docs": 900,
+  "val_ids_sha256": "b109f435d2d5f07203144dce3b15ab9f29ba1aac1f189b3ccf0329fbc32b4b1e",
+  "web_candidates": 16000
+}

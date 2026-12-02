@@ -1,0 +1,12 @@
+condition,seed,n_ratings,n_documents,grammar_mean,faithfulness_mean,headline_quality_mean
+byt5,123,10,5,1.5,2.6,1.1
+mt5,123,10,5,1.0,2.9,1.1
+mt5,2024,10,5,1.3,3.2,1.4
+qwen_base,123,10,5,1.6,2.7,1.6
+qwen_base,2024,10,5,1.6,2.7,1.6
+qwen_cpt,123,10,5,2.2,2.0,1.4
+qwen_cpt,2024,10,5,2.0,2.2,1.9
+qwen_cpt_sft,123,10,5,1.6,2.0,1.6
+qwen_cpt_sft,2024,10,5,2.2,2.4,1.6
+qwen_sft,123,10,5,2.1,2.9,1.9
+qwen_sft,2024,10,5,2.0,3.0,1.7

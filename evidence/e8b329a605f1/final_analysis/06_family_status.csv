@@ -1,0 +1,12 @@
+family,expected,computed,complete,holm_applied
+A_CPT_effects_8,8,8,True,True
+B_interactions_12,12,12,True,True
+C_vs_full_SFT_6,6,6,True,True
+D_seed2024_CPT_6,6,6,True,True
+E_seed2024_interactions_6,6,6,True,True
+F_per_seed_descriptive,16,16,True,False
+G2_interactions_verified_new_weights,12,6,False,False
+G_without_unverified_new_weights,8,6,False,False
+H_label_saving_chrF_6,6,6,True,True
+I_source_exploratory,16,16,True,False
+J_length_exploratory,16,16,True,False

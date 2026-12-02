@@ -1,0 +1,11 @@
+{
+  "alpha": 32,
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "epochs": 1,
+  "grad_accum": 8,
+  "learning_rate": 0.0001,
+  "max_steps": -1,
+  "max_tokens": 384,
+  "rank": 16,
+  "train_batch_size": 1
+}

@@ -1,0 +1,559 @@
+{
+  "analysis_archive_sha256": "8ef7419f682aebcc4f8082e8b390a1aa73bfb59f325489aa9aa495db6d550abc",
+  "files": [
+    {
+      "export_file": "original/tables/CPT_SEED_OVERVIEW.csv",
+      "source_group": "original",
+      "source_member": "tables/CPT_SEED_OVERVIEW.csv",
+      "source_sha256": "517b2092b8c8a186db5e8c4b0bdf30307195a46494c5fb96e9f88ae6b66bac20"
+    },
+    {
+      "export_file": "original/tables/cpt_only_training_history_seed123.csv",
+      "source_group": "original",
+      "source_member": "tables/cpt_only_training_history_seed123.csv",
+      "source_sha256": "c9f150d9da1eb606985964037a8bfe5b612299440b6327b327e89d40085f8736"
+    },
+    {
+      "export_file": "original/tables/cpt_only_runs_seed123.csv",
+      "source_group": "original",
+      "source_member": "tables/cpt_only_runs_seed123.csv",
+      "source_sha256": "b60754444563e824633a32cb901741e7ad529fac7d2668a0621d69e9dadea3cf"
+    },
+    {
+      "export_file": "original/tables/cpt_only_training_history_seed2024.csv",
+      "source_group": "original",
+      "source_member": "tables/cpt_only_training_history_seed2024.csv",
+      "source_sha256": "07525af9354c929dcf9f9116df81bb95350eb90d7a40392411720b97c5b9cb3f"
+    },
+    {
+      "export_file": "original/tables/cpt_only_runs_seed2024.csv",
+      "source_group": "original",
+      "source_member": "tables/cpt_only_runs_seed2024.csv",
+      "source_sha256": "759b08d439fc6bfee6071f4befda5b51e73c49dda503a8260049e2cedc6a7443"
+    },
+    {
+      "export_file": "original/tables/lm_qwen_base_seed0_offset120.csv",
+      "source_group": "original",
+      "source_member": "tables/lm_qwen_base_seed0_offset120.csv",
+      "source_sha256": "6ddd76114ecc87837fc76174f4e44fe67f18143873ba9dce49608e9f8f38a182"
+    },
+    {
+      "export_file": "original/tables/lm_qwen_cpt_seed123_offset120.csv",
+      "source_group": "original",
+      "source_member": "tables/lm_qwen_cpt_seed123_offset120.csv",
+      "source_sha256": "e18c142749f215c816635a356ade9598da0055b17cb7400ca3170e4f2f6c9145"
+    },
+    {
+      "export_file": "original/tables/lm_qwen_cpt_seed2024_offset120.csv",
+      "source_group": "original",
+      "source_member": "tables/lm_qwen_cpt_seed2024_offset120.csv",
+      "source_sha256": "6b144c51931b7f7688c82c4a33ab45d09638b0b7139a1d87380d085c4e3e0938"
+    },
+    {
+      "export_file": "original/tables/headline_history_qwen_sft_seed123.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_history_qwen_sft_seed123.csv",
+      "source_sha256": "29208f828da8f7c5d48ab693bb9954d59a97fae87e3cba8d41782afc3f064f1f"
+    },
+    {
+      "export_file": "original/tables/headline_training_qwen_sft_seed123.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_training_qwen_sft_seed123.csv",
+      "source_sha256": "23ed3ada42259283cf6e811d4adb58714ef368461ba35c148fc61f566c30fd79"
+    },
+    {
+      "export_file": "original/tables/headline_history_qwen_cpt_sft_seed123.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_history_qwen_cpt_sft_seed123.csv",
+      "source_sha256": "96a7c70d3c0c8a3668ec7341e4c3d69e26d8fbde9fe598690e7dd21b915bd4b7"
+    },
+    {
+      "export_file": "original/tables/headline_training_qwen_cpt_sft_seed123.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_training_qwen_cpt_sft_seed123.csv",
+      "source_sha256": "b3da9d89140aab77d6adec58fbcffd659fb6ca5f7e004ec86ee71f8fc16c85bb"
+    },
+    {
+      "export_file": "original/tables/cpt_source_composition.csv",
+      "source_group": "original",
+      "source_member": "tables/cpt_source_composition.csv",
+      "source_sha256": "fb601fa602ced8f8fa48eac619997250278ab857c466766a21807d5a68c02366"
+    },
+    {
+      "export_file": "original/tables/headline_test_ids.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_test_ids.csv",
+      "source_sha256": "583ff051950a0a3e0eb7e8522395c6a787e42885f49ee289f769933814f116db"
+    },
+    {
+      "export_file": "original/tables/headline_history_qwen_sft_seed2024.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_history_qwen_sft_seed2024.csv",
+      "source_sha256": "f954cc51dddff66826b638e6cd2184e3e8db7d57279e19b57019bf908f606e98"
+    },
+    {
+      "export_file": "original/tables/headline_training_qwen_sft_seed2024.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_training_qwen_sft_seed2024.csv",
+      "source_sha256": "272cb96f6b2874520f11b667f57541138ac21e4dd0de1db02497b1ccfc792a22"
+    },
+    {
+      "export_file": "original/tables/headline_history_qwen_cpt_sft_seed2024.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_history_qwen_cpt_sft_seed2024.csv",
+      "source_sha256": "28f767dca456b47cf4cb8566ad9fd9a0258074b4a26e34073f9eb105ccbaa82d"
+    },
+    {
+      "export_file": "original/tables/headline_training_qwen_cpt_sft_seed2024.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_training_qwen_cpt_sft_seed2024.csv",
+      "source_sha256": "c790f95ff31ca31f24a83f1fc41e5ed882aab13990d712f87f4ba68a6b69b21c"
+    },
+    {
+      "export_file": "original/tables/headline_history_mt5_seed123.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_history_mt5_seed123.csv",
+      "source_sha256": "6daf691e526d2ce758e50b729128ee893a092a158f7f54b38269ef7fa87019f0"
+    },
+    {
+      "export_file": "original/tables/headline_training_mt5_seed123.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_training_mt5_seed123.csv",
+      "source_sha256": "523a5155b3c3131e172904e3ce527868c472cd84f896fca67f32db6b030819e3"
+    },
+    {
+      "export_file": "original/tables/headline_history_byt5_seed123.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_history_byt5_seed123.csv",
+      "source_sha256": "99fe4e928eeffe422aa1e074e17799d2b7473c6d1389424f0125d1d59d3ca1b7"
+    },
+    {
+      "export_file": "original/tables/headline_training_byt5_seed123.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_training_byt5_seed123.csv",
+      "source_sha256": "0777821571e8fd90e109b6806ddb2df36a9f18e1b239d3d7e9199414850e7298"
+    },
+    {
+      "export_file": "original/tables/headline_history_mt5_seed2024.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_history_mt5_seed2024.csv",
+      "source_sha256": "f232f464513f61a2494c9ee002990caef0368095d5691f36ffb52c7c4ef4b560"
+    },
+    {
+      "export_file": "original/tables/headline_training_mt5_seed2024.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_training_mt5_seed2024.csv",
+      "source_sha256": "36d9bed83ddd4559ba7def6203ee220beb0e7399cf75ee3f6231eda2be2340f1"
+    },
+    {
+      "export_file": "original/tables/headline_history_byt5_seed2024.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_history_byt5_seed2024.csv",
+      "source_sha256": "585e79c89a7ae28a14a01ae461f19da450c1838d27ef69dac0715ef8739fa584"
+    },
+    {
+      "export_file": "original/tables/headline_training_byt5_seed2024.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_training_byt5_seed2024.csv",
+      "source_sha256": "2d5cf296ba19122c29419acce948ca40e82db98b1c780fb07cf816095db616a7"
+    },
+    {
+      "export_file": "original/tables/headline_qwen_base_seed123_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_qwen_base_seed123_scores.csv",
+      "source_sha256": "3942ed4b1ee464db893d07e54855fc42f637b675296ed322c12a2d375ddd9f76"
+    },
+    {
+      "export_file": "original/tables/headline_qwen_cpt_seed123_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_qwen_cpt_seed123_scores.csv",
+      "source_sha256": "be14687f7a1db3a568aaa73d9a9906a4b0d8435c346d59a0cfd53b3e24a94a22"
+    },
+    {
+      "export_file": "original/tables/headline_qwen_sft_seed123_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_qwen_sft_seed123_scores.csv",
+      "source_sha256": "dfb55e0cda9836446fd57c18d9a7f05fde547acd56fab79c77166d6123343505"
+    },
+    {
+      "export_file": "original/tables/headline_qwen_cpt_sft_seed123_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_qwen_cpt_sft_seed123_scores.csv",
+      "source_sha256": "53bd15419008eaa0ea6e7159837c61bbd4e9641cb7a60a041c2652e3d1a714ca"
+    },
+    {
+      "export_file": "original/tables/headline_mt5_seed123_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_mt5_seed123_scores.csv",
+      "source_sha256": "d28c7af1084439fd375aaaf2fac43e8384f9e75e5e681a1705d7b98c34ba3081"
+    },
+    {
+      "export_file": "original/tables/headline_byt5_seed123_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_byt5_seed123_scores.csv",
+      "source_sha256": "2932738dbdb1b2337325c92158b957509591121650fe9775c0231d11f821452e"
+    },
+    {
+      "export_file": "original/tables/headline_qwen_base_seed2024_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_qwen_base_seed2024_scores.csv",
+      "source_sha256": "1493c5eb248399abd8e27ac6d60232195d3166cd10e365a478110f090a5c383b"
+    },
+    {
+      "export_file": "original/tables/headline_qwen_cpt_seed2024_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_qwen_cpt_seed2024_scores.csv",
+      "source_sha256": "afe5d8db8b87583f00adac5de7e96e98db9f7e4d01e689a70b915e915c01ce60"
+    },
+    {
+      "export_file": "original/tables/headline_qwen_sft_seed2024_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_qwen_sft_seed2024_scores.csv",
+      "source_sha256": "7bad14c2cda58c911a6644161eb7b8b5997b09eb4ee69d385137032316819be0"
+    },
+    {
+      "export_file": "original/tables/headline_qwen_cpt_sft_seed2024_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_qwen_cpt_sft_seed2024_scores.csv",
+      "source_sha256": "cbd4734375ee7f0eb0ee5d1fbc331a8fdd456a7c645ed5d3944e437a6981b542"
+    },
+    {
+      "export_file": "original/tables/headline_mt5_seed2024_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_mt5_seed2024_scores.csv",
+      "source_sha256": "9ce553d07b6235557189ee78b89674cb976697e1d46b31f1f15b23a447fc28a8"
+    },
+    {
+      "export_file": "original/tables/headline_byt5_seed2024_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_byt5_seed2024_scores.csv",
+      "source_sha256": "eaa91723ca9e9498cbc3b4c4d6382be281743e847ddb93534e30b31a4eea99a2"
+    },
+    {
+      "export_file": "original/tables/pipeline_qwen_cpt_direct_seed123_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/pipeline_qwen_cpt_direct_seed123_scores.csv",
+      "source_sha256": "764fb22da7cdcd89379b592e11c0e7d9e911955344ccf5919baed82b32ef15a6"
+    },
+    {
+      "export_file": "original/tables/pipeline_qwen_cpt_rag_qdrant_seed123_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/pipeline_qwen_cpt_rag_qdrant_seed123_scores.csv",
+      "source_sha256": "703fdf8ce2ca7d060e1eae210f439a32cefb9a158a249e40cf62e15ffbfb1b42"
+    },
+    {
+      "export_file": "original/tables/pipeline_qwen_cpt_rag_tfidf_seed123_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/pipeline_qwen_cpt_rag_tfidf_seed123_scores.csv",
+      "source_sha256": "3d48bd5c16df0b9cfdad09c96b04ad6cbbea55e70f7a13c3b4c459d97eca95a5"
+    },
+    {
+      "export_file": "original/tables/pipeline_qwen_cpt_agents_seed123_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/pipeline_qwen_cpt_agents_seed123_scores.csv",
+      "source_sha256": "23df49d4eb3c620fb0b3ec11688bab1d80495403622ad8e02e50853342fa3406"
+    },
+    {
+      "export_file": "original/tables/pipeline_qwen_cpt_rag_agents_qdrant_seed123_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/pipeline_qwen_cpt_rag_agents_qdrant_seed123_scores.csv",
+      "source_sha256": "8422233250d5037f8d937f39baf0e4f9884785d869b6678a471a13ab962eda9c"
+    },
+    {
+      "export_file": "original/tables/pipeline_qwen_cpt_direct_seed2024_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/pipeline_qwen_cpt_direct_seed2024_scores.csv",
+      "source_sha256": "626a8205a4b96bf8d875d6efc4094b3a093b742e8330e76f82bcb4f340ad119a"
+    },
+    {
+      "export_file": "original/tables/pipeline_qwen_cpt_rag_qdrant_seed2024_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/pipeline_qwen_cpt_rag_qdrant_seed2024_scores.csv",
+      "source_sha256": "eefc7bb2f4f19669b2990feb4aa03248d2b7a902e9be2b59187113bc6bb83595"
+    },
+    {
+      "export_file": "original/tables/pipeline_qwen_cpt_rag_tfidf_seed2024_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/pipeline_qwen_cpt_rag_tfidf_seed2024_scores.csv",
+      "source_sha256": "3387e7fc3aa7c74d1bd966b76dc635aabbca489948c148b02af8d7962df590c3"
+    },
+    {
+      "export_file": "original/tables/pipeline_qwen_cpt_agents_seed2024_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/pipeline_qwen_cpt_agents_seed2024_scores.csv",
+      "source_sha256": "a4b17c214a00da258ec3d2b437399326f732177f336dc5d6ada05476fbcc0fa2"
+    },
+    {
+      "export_file": "original/tables/pipeline_qwen_cpt_rag_agents_qdrant_seed2024_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/pipeline_qwen_cpt_rag_agents_qdrant_seed2024_scores.csv",
+      "source_sha256": "b439794569e232abb69889ee63021fbb997e1f9e637f67b8fdd95a7123065e5e"
+    },
+    {
+      "export_file": "original/automated_judge/headline_qwen_base_seed123_judge_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_qwen_base_seed123_judge_scores.csv",
+      "source_sha256": "7425793cedf90c78be7c1e8fb5c9f15c6d5f0b805c4ca9e4a9b17f66a0b153dc"
+    },
+    {
+      "export_file": "original/automated_judge/headline_qwen_cpt_seed123_judge_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_qwen_cpt_seed123_judge_scores.csv",
+      "source_sha256": "425d2c096d98b6e9cb0da98e386abcc1a623b9b9fa01a57dc69fcd16905b70d2"
+    },
+    {
+      "export_file": "original/automated_judge/headline_qwen_sft_seed123_judge_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_qwen_sft_seed123_judge_scores.csv",
+      "source_sha256": "b9f786b54c0952e7f92d3835dd3e364be12a50f594aeace77ccb607cf10e2783"
+    },
+    {
+      "export_file": "original/automated_judge/headline_qwen_cpt_sft_seed123_judge_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_qwen_cpt_sft_seed123_judge_scores.csv",
+      "source_sha256": "3bfd552b6490e575011cc239d51374955e35b3dc92ee5e3cb25b81aeedb7f00e"
+    },
+    {
+      "export_file": "original/automated_judge/headline_mt5_seed123_judge_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_mt5_seed123_judge_scores.csv",
+      "source_sha256": "3dfe661255656dfc858ef671a494a8b687f02c15ac7ce41c8e21b42440549121"
+    },
+    {
+      "export_file": "original/automated_judge/headline_byt5_seed123_judge_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_byt5_seed123_judge_scores.csv",
+      "source_sha256": "c13d3a075f7607e01e77902f05c65740077fb903f46b4d8c6ef0c9568786a08a"
+    },
+    {
+      "export_file": "original/automated_judge/headline_qwen_base_seed2024_judge_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_qwen_base_seed2024_judge_scores.csv",
+      "source_sha256": "565a379b3de9a9c5258046b5e82664fff161ee1a19d3b064457e3fb5ecde5998"
+    },
+    {
+      "export_file": "original/automated_judge/headline_qwen_cpt_seed2024_judge_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_qwen_cpt_seed2024_judge_scores.csv",
+      "source_sha256": "08c80425dda12100ddf3f5f15c47eb7042b3911fd994031e02942b1bcaafe466"
+    },
+    {
+      "export_file": "original/automated_judge/headline_qwen_sft_seed2024_judge_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_qwen_sft_seed2024_judge_scores.csv",
+      "source_sha256": "f725667e41c7a47a93f4ee9557e8bbf58b936be9bb96858251db9eb20531ae8b"
+    },
+    {
+      "export_file": "original/automated_judge/headline_qwen_cpt_sft_seed2024_judge_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_qwen_cpt_sft_seed2024_judge_scores.csv",
+      "source_sha256": "abc1cd5a6a77df4e70738b43b216b714fa8a3e449e2384a021886a94b3f5fe73"
+    },
+    {
+      "export_file": "original/automated_judge/headline_mt5_seed2024_judge_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_mt5_seed2024_judge_scores.csv",
+      "source_sha256": "8ac48cfa35d74242a8a7d95624ea3141cc6ec662aa517dd49d621cfc528e55e1"
+    },
+    {
+      "export_file": "original/automated_judge/headline_byt5_seed2024_judge_scores.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_byt5_seed2024_judge_scores.csv",
+      "source_sha256": "a198947332c6aca027f0649ac9fc7be00e31c0f022ca6ef2eed7f0440922d525"
+    },
+    {
+      "export_file": "original/tables/preregistered_paired_tests.csv",
+      "source_group": "original",
+      "source_member": "tables/preregistered_paired_tests.csv",
+      "source_sha256": "e47cc98d631ddbc1d41330a146a25d991b02a1aa26f69804acdd12a6532b4bc3"
+    },
+    {
+      "export_file": "original/tables/headline_SOURCE_BREAKDOWN.csv",
+      "source_group": "original",
+      "source_member": "tables/headline_SOURCE_BREAKDOWN.csv",
+      "source_sha256": "34b18da226ae6cc663c3a42a4beef318fba36b959cd16b5c437856130e195eaf"
+    },
+    {
+      "export_file": "original/tables/pipeline_SOURCE_BREAKDOWN.csv",
+      "source_group": "original",
+      "source_member": "tables/pipeline_SOURCE_BREAKDOWN.csv",
+      "source_sha256": "123ab37832059a16d77e7c52820693820f1bfac4baec73fcaffdb608c44ec483"
+    },
+    {
+      "export_file": "original/tables/SUMMARY_METRICS.csv",
+      "source_group": "original",
+      "source_member": "tables/SUMMARY_METRICS.csv",
+      "source_sha256": "bdd3d2357dcf702621567706b2a9c7f8ceab93b049311206fc6612b8e66cbf5b"
+    },
+    {
+      "export_file": "protocol/cpt_split_lock.json",
+      "source_group": "original",
+      "source_member": "manifests/cpt_split_lock.json",
+      "source_sha256": "64dacb37fda537d662d359d7a55873698e1221fae170e8c9e3bad754aa800874"
+    },
+    {
+      "export_file": "protocol/cpt_recipe_lock.json",
+      "source_group": "original",
+      "source_member": "manifests/cpt_recipe_lock.json",
+      "source_sha256": "f5456a7927670dbbee0c43520a15e383eb269afcaf307f651359c4654b424ff9"
+    },
+    {
+      "export_file": "protocol/headline_split_lock.json",
+      "source_group": "original",
+      "source_member": "manifests/headline_split_lock.json",
+      "source_sha256": "bc78b896f5c4369f577982a0d48439a221e0bd3ff225ff0c9b4e0510ff0be7f6"
+    },
+    {
+      "export_file": "protocol/hypotheses_preregistered.json",
+      "source_group": "original",
+      "source_member": "manifests/hypotheses_preregistered.json",
+      "source_sha256": "5f49383365b2db297f0ad806afeb5c5173bd1174952a44b1f9383aa6c25887b7"
+    },
+    {
+      "export_file": "protocol/cpt_token_budget.json",
+      "source_group": "original",
+      "source_member": "manifests/cpt_token_budget.json",
+      "source_sha256": "6f2ecb5aa9762753c23807534187b9b8c0985c78aaf2074e2bf05c643efe1692"
+    },
+    {
+      "export_file": "protocol/frozen_dataset_revisions.json",
+      "source_group": "original",
+      "source_member": "manifests/frozen_dataset_revisions.json",
+      "source_sha256": "cdf78a81dcf38e81a111b49e80ae7843f38a51e175072e4ef787c845da624016"
+    },
+    {
+      "export_file": "protocol/headline_near_dedup_audit.json",
+      "source_group": "original",
+      "source_member": "manifests/headline_near_dedup_audit.json",
+      "source_sha256": "c94e99e93e06cd73ba4920e7f9ef993473740a52e9c7b05c0f70c20ef28933fc"
+    },
+    {
+      "export_file": "human_pilot/human_summary_by_model.csv",
+      "source_group": "author_supplied_human_aggregate",
+      "source_member": "tables/human_summary_by_model.csv",
+      "source_sha256": "3dd9f04368b14309904d0ed846647f6089ccc3c12747c5a40965e08574d78dd4"
+    },
+    {
+      "export_file": "human_pilot/human_agreement.csv",
+      "source_group": "author_supplied_human_aggregate",
+      "source_member": "tables/human_agreement.csv",
+      "source_sha256": "a94d2bedda8bda5a81cda12d0ae453fd7b8513ce26b25d9b3c353dc76de9166a"
+    },
+    {
+      "export_file": "original/baselines/baseline_textrank_scores.csv",
+      "source_group": "baseline",
+      "source_member": "baseline_textrank_scores.csv",
+      "source_sha256": "aac39c2c643ac5959f7fedafd88c398bbbe94bbbf5a496a73e06fa5a2b8319bc"
+    },
+    {
+      "export_file": "original/baselines/baseline_lead10_scores.csv",
+      "source_group": "baseline",
+      "source_member": "baseline_lead10_scores.csv",
+      "source_sha256": "02c4d0f70e546efcd7b5e172fe6038b17c11298325f8cd5d6c62fb1b54561c1f"
+    },
+    {
+      "export_file": "original/baselines/baseline_lead1_scores.csv",
+      "source_group": "baseline",
+      "source_member": "baseline_lead1_scores.csv",
+      "source_sha256": "491226f58d29b8b06cfe103c97646bf2f697d4b99f1ee7e9e324a960cdc9db08"
+    },
+    {
+      "export_file": "final_analysis/00_checks.csv",
+      "source_group": "final_analysis",
+      "source_member": "00_checks.csv",
+      "source_sha256": "08e7b5d76b6934387dacb100b09e83254f08034eb089cd60c6bc1c8be5b33f08"
+    },
+    {
+      "export_file": "final_analysis/01_job_audit.csv",
+      "source_group": "final_analysis",
+      "source_member": "01_job_audit.csv",
+      "source_sha256": "a9696a21d059d02e947e9e8cb743d62c840974de7894d732b48e92833f6d8b7b"
+    },
+    {
+      "export_file": "final_analysis/02_model_summary.csv",
+      "source_group": "final_analysis",
+      "source_member": "02_model_summary.csv",
+      "source_sha256": "f01fb932cd4db5e67b24126b03193ee81f3adc8585971a8d6d2ac1457636cabe"
+    },
+    {
+      "export_file": "final_analysis/03_text_diagnostics_NOT_human_errors.csv",
+      "source_group": "final_analysis",
+      "source_member": "03_text_diagnostics_NOT_human_errors.csv",
+      "source_sha256": "76e3c2eb1e09ce3171cd3f7daf105a03b6ca3be4e5098d9399c9375f66f50f38"
+    },
+    {
+      "export_file": "final_analysis/04_paired_contrasts.csv",
+      "source_group": "final_analysis",
+      "source_member": "04_paired_contrasts.csv",
+      "source_sha256": "c5afe23fdfe09ee57120c8069c892a1ec2739514b5ae25dee67f61469ebe64b0"
+    },
+    {
+      "export_file": "final_analysis/05_label_saving_NI_sensitivity.csv",
+      "source_group": "final_analysis",
+      "source_member": "05_label_saving_NI_sensitivity.csv",
+      "source_sha256": "cfe2c8b3173c3fe35846df7d122f4d28430d1667021fcdc11774bfab394945aa"
+    },
+    {
+      "export_file": "final_analysis/06_family_status.csv",
+      "source_group": "final_analysis",
+      "source_member": "06_family_status.csv",
+      "source_sha256": "723aace297e986706cfa9acd7949ae6ce140199a0f38efa14741315a121f8c81"
+    },
+    {
+      "export_file": "final_analysis/07_learning_curve.csv",
+      "source_group": "final_analysis",
+      "source_member": "07_learning_curve.csv",
+      "source_sha256": "75a50329b95f15c599b54697dccffa420fa70820d363b6041b1f2f2ee31b4bd6"
+    },
+    {
+      "export_file": "final_analysis/08_original_archived_tests.csv",
+      "source_group": "final_analysis",
+      "source_member": "08_original_archived_tests.csv",
+      "source_sha256": "e0f52000e7b12efe4325f0b2a75d9cdbf8dd3c09c9cb7559ee1df7e5e4b71009"
+    },
+    {
+      "export_file": "final_analysis/09_original_recomputed_tests.csv",
+      "source_group": "final_analysis",
+      "source_member": "09_original_recomputed_tests.csv",
+      "source_sha256": "c4d40c468d3045b583080e13b4d9326e7c26174018bed81ea211cd0dcf940c3c"
+    },
+    {
+      "export_file": "final_analysis/10_original_model_summary.csv",
+      "source_group": "final_analysis",
+      "source_member": "10_original_model_summary.csv",
+      "source_sha256": "78b3dd1f78d95cacfbc3d8abc36c7ca8a53b76e229b1e613fc352950f51eea52"
+    },
+    {
+      "export_file": "final_analysis/11_classical_baselines.csv",
+      "source_group": "final_analysis",
+      "source_member": "11_classical_baselines.csv",
+      "source_sha256": "68c587faaa6e20b43efbc2f0d4df72c4812f11219f03beeca9654ad8696e3563"
+    },
+    {
+      "export_file": "final_analysis/12_token_budget.csv",
+      "source_group": "final_analysis",
+      "source_member": "12_token_budget.csv",
+      "source_sha256": "eb2b8e8e870d4c7d6e53349eefdd199ab68c1f56f2c29790fff5cd5e3d10244f"
+    },
+    {
+      "export_file": "final_analysis/15_original_H2_secondary.csv",
+      "source_group": "final_analysis",
+      "source_member": "15_original_H2_secondary.csv",
+      "source_sha256": "ff1b8acd8621724bb9ab55e08fddf21f7b6e60ed0f4bec52a1381281b333e122"
+    },
+    {
+      "export_file": "final_analysis/16_paired_document_scores_numeric.csv",
+      "source_group": "final_analysis",
+      "source_member": "16_paired_document_scores_numeric.csv",
+      "source_sha256": "23408e241e7b815d2d0c746483a5b8a951c235b37d5953dc6bd2d22a3eedf600"
+    },
+    {
+      "export_file": "protocol/final_analysis_metadata.json",
+      "source_group": "final_analysis",
+      "source_member": "analysis_manifest.json",
+      "source_sha256": "46f44084c511d10c7e25fe92bc57b05a80343058076dd289ad8c6e4ba9563c19"
+    }
+  ],
+  "model_registry_origin": "Author publication log, 2026-12-01; 19 repositories reported public and checksum-verified.",
+  "original_archive_sha256": "111801d2e41d574590c69166339b9c2037ddc0e3e73eebf1c1a941c77360fe37"
+}

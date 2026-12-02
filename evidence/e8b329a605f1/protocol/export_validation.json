@@ -1,0 +1,15 @@
+{
+  "baseline_document_scores": 900,
+  "checked_holm_adjustments": 44,
+  "checks": [
+    "input SHA-256",
+    "test pairing and metric ranges",
+    "16 model means",
+    "3 baseline means",
+    "8 CPT effect estimates",
+    "Holm corrections"
+  ],
+  "final_configurations": 16,
+  "final_document_scores": 4800,
+  "scope": "Checks numeric exports, not fresh generation or independent verification of model training."
+}

@@ -1,0 +1,2 @@
+condition,seed,full_epoch_completed,epoch,n_train,n_val,training_loss,val_loss,duration_minutes,headline_test_sha
+qwen_sft,2024,True,2.0,1989,248,1.2750056714427715,1.5996289253234863,41.823831348816675,64b1c819b0d8d4631c10d1a9bf5bb774b3d9b487c44722946885f5e3fe8f6ea7

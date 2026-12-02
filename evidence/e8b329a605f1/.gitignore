@@ -1,0 +1,10 @@
+*.py
+*.ipynb
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+.env
+.env.*
+*token*secret*

@@ -1,0 +1,28 @@
+{
+  "after": 4553,
+  "before": 4565,
+  "cutoff": 0.89,
+  "max_features": 55000,
+  "max_passes": 5,
+  "method": "global_char_tfidf_connected_components",
+  "ngram_range": [
+    3,
+    4
+  ],
+  "passes": [
+    {
+      "after": 4553,
+      "before": 4565,
+      "components": 4553,
+      "near_duplicate_edges": 18,
+      "pass": 1
+    },
+    {
+      "after": 4553,
+      "before": 4553,
+      "near_duplicate_edges": 0,
+      "pass": 2
+    }
+  ],
+  "removed": 12
+}
